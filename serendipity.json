@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "text": "太平洋のマーシャル諸島には、島の位置だけでなく波のうねりを木の棒と貝殻で表す航海図がある。航海者はその知識を出航前に覚え、海上では波を読み取って進む。海を身体で理解する独自の航海技術、マーシャル諸島のスティック・チャート（Stick Charts）だ。",
-      "sourceUrl": "https://ichcourier.unesco-ichcap.org/board.es?act=view&bid=A102&list_no=378&mid=a10501000000",
-      "category": "CULTURE",
-      "title": "波を読む、海の航海図"
+      "text": "ニューヨークの清掃職員8500人と握手し、一人ずつ感謝を伝えた芸術家がいる。1979年から約11か月、都市を支える見えにくい労働を芸術の主役にした。ミアレ・ラダーマン・ユケレスの作品「Touch Sanitation」。",
+      "sourceUrl": "https://queensmuseum.org/exhibition/mierle-laderman-ukeles/",
+      "category": "ART",
+      "title": "8500人に感謝する芸術"
     },
     {
-      "text": "真っ白な美術館の壁が、来場者数千人の身長を記録することで巨大な作品に変わった。名前と日付を添えた線が重なり、見知らぬ人々の存在が一つの風景になる。スロバキアの芸術家ロマン・オンダークの作品『Measuring the Universe』（2007年）だ。",
-      "sourceUrl": "https://www.moma.org/collection/works/128840",
-      "category": "ART",
-      "title": "人間の身長で描く芸術作品"
+      "text": "野生のゾウは仲間を名前のような鳴き声で呼び分けているらしい。録音を再生すると、自分宛ての声により強く反応した。人間以外の動物にも個体を指す音声がある可能性を示す、2024年のMichael Pardoらのアフリカゾウ研究。",
+      "sourceUrl": "https://www.nature.com/articles/s41559-024-02420-w?trk=article-ssr-frontend-pulse_little-text-block",
+      "category": "SCIENCE",
+      "title": "ゾウも仲間を名前で呼ぶ？"
     }
   ]
 }
