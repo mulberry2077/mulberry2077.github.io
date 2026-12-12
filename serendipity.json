@@ -4,11 +4,15 @@
   "items": [
     {
       "text": "太平洋のマーシャル諸島には、島の位置だけでなく波のうねりを木の棒と貝殻で表す航海図がある。航海者はその知識を出航前に覚え、海上では波を読み取って進む。海を身体で理解する独自の航海技術、マーシャル諸島のスティック・チャート（Stick Charts）だ。",
-      "sourceUrl": "https://ichcourier.unesco-ichcap.org/board.es?act=view&bid=A102&list_no=378&mid=a10501000000"
+      "sourceUrl": "https://ichcourier.unesco-ichcap.org/board.es?act=view&bid=A102&list_no=378&mid=a10501000000",
+      "category": "CULTURE",
+      "title": "波を読む、海の航海図"
     },
     {
       "text": "真っ白な美術館の壁が、来場者数千人の身長を記録することで巨大な作品に変わった。名前と日付を添えた線が重なり、見知らぬ人々の存在が一つの風景になる。スロバキアの芸術家ロマン・オンダークの作品『Measuring the Universe』（2007年）だ。",
-      "sourceUrl": "https://www.moma.org/collection/works/128840"
+      "sourceUrl": "https://www.moma.org/collection/works/128840",
+      "category": "ART",
+      "title": "人間の身長で描く芸術作品"
     }
   ]
 }
