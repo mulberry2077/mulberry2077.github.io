@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
-      "text": "NASAが新望遠鏡の初画像を公開。最大100億画素を超える宇宙の眺めで、あなたは最初に何を探す？",
-      "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "category": "SCIENCE",
-      "title": "宇宙の初画像は100億画素超"
+      "category": "ART",
+      "title": "2114年まで読めない本",
+      "text": "今書かれた小説が読めるのは2114年！ノルウェーでは毎年一人の作家が未公開の原稿を預け、植林した木を100年後に紙にして出版する計画が進む。未来の読者へ文化を託す、ケイティ・パターソンの芸術作品「Future Library」。",
+      "sourceUrl": "https://www.futurelibrary.no/"
     },
     {
-      "text": "タンザニアの音楽「シンゲリ」がユネスコ無形文化遺産に。未来へ残したい身近な音楽は何？",
-      "sourceUrl": "https://www.unesco.org/en/articles/unesco-inscribes-60-new-cultural-practices-intangible-cultural-heritage",
-      "category": "MUSIC",
-      "title": "シンゲリが無形文化遺産に"
+      "category": "SCIENCE",
+      "title": "仲間から難問を学ぶハチ",
+      "text": "24日間かけても解けなかった仕掛けを、仲間と一緒なら解けるハチがいた。二段階の操作が必要な箱を使った実験で、手本を見た15匹中5匹が解法を習得。昆虫の社会的学習を示す、Alice Bridgesらの2024年のマルハナバチ研究だ。",
+      "sourceUrl": "https://www.nature.com/articles/s41586-024-07126-4"
     }
   ]
 }
