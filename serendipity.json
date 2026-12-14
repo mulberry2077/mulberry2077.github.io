@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
-      "text": "ニューヨークの清掃職員8500人と握手し、一人ずつ感謝を伝えた芸術家がいる。1979年から約11か月、都市を支える見えにくい労働を芸術の主役にした。ミアレ・ラダーマン・ユケレスの作品「Touch Sanitation」。",
-      "sourceUrl": "https://queensmuseum.org/exhibition/mierle-laderman-ukeles/",
-      "category": "ART",
-      "title": "8500人に感謝する芸術"
+      "text": "NASAが新望遠鏡の初画像を公開。最大100億画素を超える宇宙の眺めで、あなたは最初に何を探す？",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "category": "SCIENCE",
+      "title": "宇宙の初画像は100億画素超"
     },
     {
-      "text": "野生のゾウは仲間を名前のような鳴き声で呼び分けているらしい。録音を再生すると、自分宛ての声により強く反応した。人間以外の動物にも個体を指す音声がある可能性を示す、2024年のMichael Pardoらのアフリカゾウ研究。",
-      "sourceUrl": "https://www.nature.com/articles/s41559-024-02420-w?trk=article-ssr-frontend-pulse_little-text-block",
-      "category": "SCIENCE",
-      "title": "ゾウも仲間を名前で呼ぶ？"
+      "text": "タンザニアの音楽「シンゲリ」がユネスコ無形文化遺産に。未来へ残したい身近な音楽は何？",
+      "sourceUrl": "https://www.unesco.org/en/articles/unesco-inscribes-60-new-cultural-practices-intangible-cultural-heritage",
+      "category": "MUSIC",
+      "title": "シンゲリが無形文化遺産に"
     }
   ]
 }
