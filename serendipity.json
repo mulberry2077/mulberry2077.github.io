@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
-      "text": "カプコンが『逆転裁判』の新作を発表。次の法廷ミステリーに登場してほしい奇妙な証拠は？",
-      "sourceUrl": "https://captown.capcom.com/en/theaters/aceattorney/70",
-      "category": "GAME",
-      "title": "逆転裁判の新作を発表"
+      "text": "Googleの音楽AI「Lyria 4」は曲の一部分や楽器を差し替えられる。あなたなら何の音を変えてみる？",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "category": "MUSIC",
+      "title": "音楽AIが曲の一部を編集"
     },
     {
-      "text": "バルバドスの路上テニスが2026年の無形文化遺産に。身近な遊びが文化遺産になるなら何を推す？",
-      "sourceUrl": "https://www.unesco.org/en/articles/unesco-inscribes-60-new-cultural-practices-intangible-cultural-heritage",
-      "category": "CULTURE",
-      "title": "路上テニスが文化遺産に"
+      "text": "ユネスコの土を題材にしたゲーム制作企画から5作品が生まれた。土を主役にするなら、どんなルールにする？",
+      "sourceUrl": "https://www.unesco.org/en/articles/games-soils-soilscape-initiative-powered-unesco",
+      "category": "GAME",
+      "title": "土を題材にゲームを制作"
     }
   ]
 }
