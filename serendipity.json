@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "text": "Googleの音楽AI「Lyria 4」は曲の一部分や楽器を差し替えられる。あなたなら何の音を変えてみる？",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "category": "MUSIC",
-      "title": "音楽AIが曲の一部を編集"
+      "text": "小惑星ベンヌの試料から生命のエネルギー分子に関わるリン酸の鎖が見つかった。宇宙に何が眠ると思う？",
+      "sourceUrl": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+      "category": "SCIENCE",
+      "title": "ベンヌにリン酸の鎖"
     },
     {
-      "text": "ユネスコの土を題材にしたゲーム制作企画から5作品が生まれた。土を主役にするなら、どんなルールにする？",
-      "sourceUrl": "https://www.unesco.org/en/articles/games-soils-soilscape-initiative-powered-unesco",
-      "category": "GAME",
-      "title": "土を題材にゲームを制作"
+      "text": "インドネシアの若者が「炊いた米を混ぜてあおぐ」伝統を動画で記録。家の食卓で残したい習慣は？",
+      "sourceUrl": "https://www.unesco.org/en/articles/rice-and-new-generation-kasepuhan-gelaralam",
+      "category": "CULTURE",
+      "title": "米の伝統を動画で記録"
     }
   ]
 }
