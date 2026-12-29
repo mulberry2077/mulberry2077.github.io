@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-29",
   "items": [
     {
-      "text": "小惑星ベンヌの試料から生命のエネルギー分子に関わるリン酸の鎖が見つかった。宇宙に何が眠ると思う？",
-      "sourceUrl": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
-      "category": "SCIENCE",
-      "title": "ベンヌにリン酸の鎖"
+      "category": "CULTURE",
+      "title": "歌合戦で争いを解決",
+      "text": "グリーンランドのイヌイットには、対立する人同士が歌で互いを風刺し、観衆の笑いなどで勝敗を決める伝統があった。芸術が争いの深刻化を抑え、共同体の関係を維持する役割を担っていたという。歌合戦の名称はIveneq。",
+      "sourceUrl": "https://ich.unesco.org/doc/src/47867.pdf"
     },
     {
-      "text": "インドネシアの若者が「炊いた米を混ぜてあおぐ」伝統を動画で記録。家の食卓で残したい習慣は？",
-      "sourceUrl": "https://www.unesco.org/en/articles/rice-and-new-generation-kasepuhan-gelaralam",
-      "category": "CULTURE",
-      "title": "米の伝統を動画で記録"
+      "category": "ART",
+      "title": "触れるたびに変わる彫刻",
+      "text": "鑑賞者が自由に形を変えられる彫刻が1960年代のブラジルで生まれた。蝶番でつないだ金属板を動かすことで、鑑賞者自身が作品の創造に参加する。作者と鑑賞者の境界を問い直したリジア・クラークの作品「Bichos」だ。",
+      "sourceUrl": "https://masp.org.br/en/collections/works/critter"
     }
   ]
 }
