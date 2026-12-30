@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "category": "CULTURE",
-      "title": "歌合戦で争いを解決",
-      "text": "グリーンランドのイヌイットには、対立する人同士が歌で互いを風刺し、観衆の笑いなどで勝敗を決める伝統があった。芸術が争いの深刻化を抑え、共同体の関係を維持する役割を担っていたという。歌合戦の名称はIveneq。",
-      "sourceUrl": "https://ich.unesco.org/doc/src/47867.pdf"
+      "category": "ART",
+      "title": "狐火の数で豊作を占う",
+      "text": "大晦日の夜、江戸の王子では、農家が狐のともす火を数えて翌年の稲の出来を占ったという。星空の下、王子稲荷へ向かう狐の行列を描いたのは歌川広重。暗い森の奥まで小さな火が連なる『名所江戸百景　王子装束ゑの木大晦日の狐火』。",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/55553"
     },
     {
-      "category": "ART",
-      "title": "触れるたびに変わる彫刻",
-      "text": "鑑賞者が自由に形を変えられる彫刻が1960年代のブラジルで生まれた。蝶番でつないだ金属板を動かすことで、鑑賞者自身が作品の創造に参加する。作者と鑑賞者の境界を問い直したリジア・クラークの作品「Bichos」だ。",
-      "sourceUrl": "https://masp.org.br/en/collections/works/critter"
+      "category": "CULTURE",
+      "title": "古い年を人形にして送る",
+      "text": "エクアドルのグアヤキルでは、大晦日に人形を焼いて年を越す。職人が張り子や木で作るのは、有名人や人気キャラクターの姿。2024年末には市が1,100人に販売を許可した。人形の名は「古い年」を意味するAño Viejo。",
+      "sourceUrl": "https://guayaquil.gob.ec/comerciantes-monigotes-venden-productos-sectores-guayaquil/"
     }
   ]
 }
