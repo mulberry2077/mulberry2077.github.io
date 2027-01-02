@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "items": [
     {
-      "category": "SCIENCE",
-      "title": "温暖化で一日が長くなる",
-      "text": "氷河や氷床が融けて水が移動すると、地球の自転がわずかに遅くなるという研究。もし一日が長くなったら何をする？",
-      "sourceUrl": "https://doi.org/10.1073/pnas.2406930121"
+      "category": "TECHNOLOGY",
+      "title": "恒星光を1000万分の1以下に",
+      "text": "NASAのローマン宇宙望遠鏡は恒星の光を1000万分の1以下に抑える目標を達成。直接見てみたい惑星は？",
+      "sourceUrl": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
     },
     {
-      "category": "ART",
-      "title": "日付だけを描く絵画",
-      "text": "河原温は制作した日付を描いた絵を箱に収め、その日の新聞の切り抜きを添えた。あなたなら今日をどう記録する？",
-      "sourceUrl": "https://diaart.org/exhibition/exhibitions-projects/on-kawara-exhibition/period/2024-02-28/type/performance"
+      "category": "GAME",
+      "title": "PS Plusに1月の4作品",
+      "text": "PS Plusの1月フリープレイに協力型の『冥人奇譚』など4作品が5日から登場予定。あなたなら誰と挑戦する？",
+      "sourceUrl": "https://blog.ja.playstation.com/2026/12/31/20261231-psplus-freeplay-o/"
     }
   ]
 }
